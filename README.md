@@ -32,3 +32,7 @@ npm test
 ## Error boundary
 I left a comment in `src/features/orderbook/OrderBook.js` that can be commented to test Error Boundary handling. 
 I am an advocate of clean code, speaking for itself without comments however I thought this would help for demonstration purposes.
+
+## Licence
+
+MIT. See [LICENSE](LICENSE).
